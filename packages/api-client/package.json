@@ -1,0 +1,10 @@
+{
+  "name": "@st-group/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "build": "tsc -p tsconfig.json", "typecheck": "tsc -p tsconfig.json --noEmit", "lint": "tsc -p tsconfig.json --noEmit", "test": "node --test" },
+  "dependencies": { "@st-group/shared-types": "workspace:*" },
+  "devDependencies": { "typescript": "5.9.3" }
+}

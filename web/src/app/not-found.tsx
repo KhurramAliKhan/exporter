@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <main className="shell py-32 text-center"><p className="text-sm font-bold text-blue-700">404</p><h1 className="mt-3 text-5xl font-black">That road ends here.</h1><p className="mt-4 text-slate-500">The page or listing may have moved.</p><Link href="/" className="mt-8 inline-block rounded-xl bg-blue-700 px-6 py-3 font-bold text-white">Back home</Link></main>; }

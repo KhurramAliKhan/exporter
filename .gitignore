@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.expo/
+dist/
+coverage/
+.turbo/
+.env
+.env.local
+*.log
+android/app/build/
+android/.gradle/
+!.env.example

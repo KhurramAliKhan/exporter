@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ST Group",
+    "slug": "st-group",
+    "scheme": "stgroup",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": { "package": "com.example.stgroup", "edgeToEdgeEnabled": true },
+    "plugins": ["expo-router", "expo-secure-store"],
+    "experiments": { "typedRoutes": true },
+    "extra": { "router": {}, "eas": { "projectId": "replace-with-eas-project-id" } }
+  }
+}

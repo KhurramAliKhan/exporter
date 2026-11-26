@@ -1,0 +1,2 @@
+import { Tabs } from "expo-router";
+export default function TabLayout() { return <Tabs screenOptions={{ headerShadowVisible: false, tabBarActiveTintColor: "#1d4ed8" }}><Tabs.Screen name="index" options={{ title: "Home" }}/><Tabs.Screen name="browse" options={{ title: "Browse" }}/><Tabs.Screen name="favorites" options={{ title: "Favorites" }}/><Tabs.Screen name="account" options={{ title: "Account" }}/></Tabs>; }
