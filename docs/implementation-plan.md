@@ -14,7 +14,7 @@ Status reviewed against the complete requirements on 26 November 2026. A checked
 - [x] Supabase browser, server-session, and privileged server client factories
 - [x] Reference-site analysis and architecture/API/database/deployment documents
 - [x] CI quality workflow for install, lint, typecheck, tests, and builds
-- [ ] Apply the migration to the remote Supabase project (requires database password or dashboard SQL access)
+- [ ] Apply the migration to hosted Supabase project `hzhtlxihibywnkawtllt` (runtime connectivity verified; required tables are currently absent; needs database password or scoped `database_write` token)
 - [ ] Implement web authentication flows and session-refresh middleware
 - [ ] Implement explicit RBAC service guards and automated RLS/authorization tests
 - [ ] Add structured logging, centralized API errors, rate limiting, Turnstile, CSRF/CORS and security headers

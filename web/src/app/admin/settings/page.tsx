@@ -1,0 +1,1 @@
+export default function SettingsPage(){return <div className="rounded-2xl bg-white p-10"><h1 className="text-3xl font-black">Settings</h1><p className="mt-3 text-slate-500">Company identity, contact channels, currencies, SEO, and policy content will be configured here.</p></div>}

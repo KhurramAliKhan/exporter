@@ -1,0 +1,2 @@
+import { Heart } from "lucide-react";
+export default function FavoritesPage(){return <main className="shell py-20 text-center"><Heart size={48} className="mx-auto text-blue-700"/><h1 className="mt-6 text-4xl font-black">Your saved inventory</h1><p className="mx-auto mt-4 max-w-xl text-slate-500">Sign in to keep favorites synchronized across the website and Android app.</p><a href="/cars" className="mt-8 inline-block rounded-xl bg-blue-700 px-6 py-3 font-bold text-white">Browse inventory</a></main>}
